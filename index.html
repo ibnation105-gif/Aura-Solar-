@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aura Solar — Premium Solar, East Legon</title>
+<meta name="description" content="Aura Solar designs and installs premium residential solar systems in East Legon, Accra — engineered for the region's finest homes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .hero {
+    position: relative;
+    height: 92vh;
+    min-height: 560px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+  }
+  .hero-video {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: -2;
+  }
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(18,35,58,0.35) 0%, rgba(18,35,58,0.15) 40%, rgba(18,35,58,0.75) 100%);
+    z-index: -1;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 620px;
+    margin: 0 6vw 64px;
+    padding: 36px;
+    color: var(--white);
+  }
+  .hero-content .eyebrow { color: var(--sky-pale); }
+  .hero-content h1 { color: var(--white); font-size: clamp(2.3rem, 6vw, 3.6rem); margin: 14px 0 18px; }
+  .hero-content p.lead { color: rgba(255,255,255,0.85); }
+  .hero-actions { display: flex; gap: 14px; margin-top: 28px; flex-wrap: wrap; }
+
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: -48px;
+    position: relative;
+    z-index: 2;
+  }
+  .stat-card {
+    padding: 28px 24px;
+    text-align: left;
+  }
+  .stat-card .num { font-family: var(--font-display); font-size: 2rem; color: var(--sky-deep); }
+  .stat-card .label { font-size: 0.85rem; color: var(--navy-soft); margin-top: 4px; }
+
+  .split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+  .split-media {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--glass-shadow);
+  }
+  .split-media img { height: 100%; object-fit: cover; }
+  .feature-list { margin-top: 22px; display: grid; gap: 16px; }
+  .feature-item { display: flex; gap: 14px; align-items: flex-start; }
+  .feature-dot {
+    width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0;
+    background: linear-gradient(135deg, var(--sky), var(--sky-deep));
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 0.9rem; font-weight: 700;
+  }
+
+  .panel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .panel-card { padding: 30px 26px; }
+  .panel-card img { border-radius: var(--radius-md); margin-bottom: 18px; height: 180px; width: 100%; object-fit: cover; }
+  .panel-card h3 { font-size: 1.15rem; margin-bottom: 8px; }
+  .panel-card p { font-size: 0.92rem; color: var(--navy-soft); }
+
+  .cta-band {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    padding: 64px 6vw;
+    text-align: center;
+    background: linear-gradient(135deg, var(--navy), var(--navy-soft));
+    color: var(--white);
+  }
+  .cta-band h2 { color: var(--white); font-size: clamp(1.8rem, 4vw, 2.6rem); }
+  .cta-band p { color: rgba(207,232,250,0.85); max-width: 480px; margin: 14px auto 28px; }
+
+  @media (max-width: 860px) {
+    .stat-row { grid-template-columns: 1fr; margin-top: 24px; }
+    .split { grid-template-columns: 1fr; }
+    .panel-grid { grid-template-columns: 1fr; }
+    .hero { height: 82vh; }
+    .hero-content { margin: 0 5vw 40px; padding: 26px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="brand-mark"></span>Aura Solar</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Get a Quote</a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <video class="hero-video" autoplay muted loop playsinline poster="./gallery-04.jpg">
+    <source src="hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content glass" style="background:rgba(18,35,58,0.28); border-color:rgba(255,255,255,0.25);">
+    <div class="eyebrow">East Legon, Accra</div>
+    <h1>Solar, engineered<br>for a finer home.</h1>
+    <p class="lead">Aura Solar designs premium residential solar systems for East Legon's most discerning homeowners — precision engineering, quiet installation, and a finish worthy of the address.</p>
+    <div class="hero-actions">
+      <a href="contact.html" class="btn btn-primary">Request a Consultation</a>
+      <a href="gallery.html" class="btn btn-ghost" style="background:rgba(255,255,255,0.15); color:#fff; border-color:rgba(255,255,255,0.4);">View Installations</a>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="stat-row">
+    <div class="glass stat-card reveal">
+      <div class="num">25 yr</div>
+      <div class="label">Panel performance warranty</div>
+    </div>
+    <div class="glass stat-card reveal">
+      <div class="num">100%</div>
+      <div class="label">Bespoke system design</div>
+    </div>
+    <div class="glass stat-card reveal">
+      <div class="num">East Legon</div>
+      <div class="label">Focused local expertise</div>
+    </div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container split">
+    <div class="split-media reveal">
+      <img src="./gallery-07.jpg" alt="Aura Solar installation team securing panels on a tiled roof">
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Why Aura</div>
+      <h2>Precision installs, discreet finish.</h2>
+      <p style="color:var(--navy-soft); margin-top:12px;">Every Aura Solar system is designed around the architecture it serves — panel lines aligned to the roof, wiring hidden, hardware selected to disappear rather than announce itself.</p>
+      <div class="feature-list">
+        <div class="feature-item">
+          <div class="feature-dot">✓</div>
+          <div><strong>Site-matched engineering</strong><br><span style="color:var(--navy-soft); font-size:0.92rem;">Every roof surveyed and modeled before a single panel is ordered.</span></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-dot">✓</div>
+          <div><strong>Premium-grade panels</strong><br><span style="color:var(--navy-soft); font-size:0.92rem;">Mono, Mono PERC, and Topcon options for maximum yield and longevity.</span></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-dot">✓</div>
+          <div><strong>White-glove installation</strong><br><span style="color:var(--navy-soft); font-size:0.92rem;">Certified crews, protected finishes, clean site handover.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Our Range</div>
+      <h2>Panel technology, matched to your roof.</h2>
+      <p>From Poly to HJT cells, we specify the technology that suits your property's exposure, roof geometry, and budget — never a one-size-fits-all install.</p>
+    </div>
+    <div class="panel-grid">
+      <div class="glass panel-card reveal">
+        <img src="./gallery-01.jpg" alt="Solar panel comparison chart: Poly, Mono, Mono PERC, Topcon, Bifacial, HJT">
+        <h3>Full Panel Range</h3>
+        <p>We source and specify across every major cell technology, so your system is built on the right one.</p>
+      </div>
+      <div class="glass panel-card reveal">
+        <img src="./gallery-06.jpg" alt="Mono-crystalline solar panel on a rooftop balcony">
+        <h3>Mono-Crystalline</h3>
+        <p>The premium standard — highest efficiency per square metre for space-constrained roofs.</p>
+      </div>
+      <div class="glass panel-card reveal">
+        <img src="./gallery-03.jpg" alt="Aura Solar technician fitting a panel on a metal roof">
+        <h3>Certified Fitting</h3>
+        <p>Every panel torque-checked and weatherproofed to manufacturer spec, not shortcut.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div class="glass-disc" style="width:340px; height:340px; top:-140px; right:-100px;"></div>
+      <h2>Ready to bring Aura to your roof?</h2>
+      <p>Tell us about your property and we'll prepare a tailored proposal — no obligation.</p>
+      <a href="contact.html" class="btn btn-primary">Start Your Quote</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div>
+      <h4><span class="brand-mark" style="display:inline-block; margin-right:6px;"></span>Aura Solar</h4>
+      <p>Premium residential solar systems, engineered and installed in East Legon, Accra.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>East Legon, Accra, Ghana</li>
+        <li><a href="contact.html">Request a Quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Aura Solar. All rights reserved.</span>
+    <span>Premium solar for East Legon</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+        </html>
